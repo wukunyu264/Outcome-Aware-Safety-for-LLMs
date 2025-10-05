@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://huggingface.co/datasets/RuiWu1123Alignment/CB-Bench">
-    <img src="https://img.shields.io/badge/HuggingFace-CB--Bench-FFD21F?style=flat-square&logo=huggingface&logoColor=black" alt="CB-Bench Dataset"></a>
+    <img src="https://img.shields.io/badge/HuggingFace-CB--Bench-242938?style=flat-square&logo=huggingface&logoColor=FFD21F" alt="CB-Bench Dataset"></a>
   <a href="https://huggingface.co/datasets/RuiWu1123Alignment/CS-Chain-4k">
-    <img src="https://img.shields.io/badge/HuggingFace-CS--Chain--4k-FFD21F?style=flat-square&logo=huggingface&logoColor=black" alt="CS-Chain-4k Dataset"></a>
+    <img src="https://img.shields.io/badge/HuggingFace-CS--Chain--4k-242938?style=flat-square&logo=huggingface&logoColor=FFD21F" alt="CS-Chain-4k Dataset"></a>
 </p>
 
 
