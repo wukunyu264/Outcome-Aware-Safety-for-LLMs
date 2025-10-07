@@ -1,14 +1,9 @@
 # Read the Scene, Not the Script: Outcome-Aware Safety for LLMs
 
-<!-- <p align="center">
-  <a href="">
+<p align="center">
+  <a href="https://arxiv.org/abs/2510.04320v1">
     <img src="https://img.shields.io/badge/arXiv-2510.01032-b31b1b?style=flat-square&logo=arxiv" alt="arXiv Paper"></a>
   &nbsp;
-  <a href="#">
-    <img src="https://img.shields.io/badge/GitHub-Project-181717?style=flat-square&logo=github" alt="GitHub Project"></a>
-</p> -->
-
-<p align="center">
   <a href="https://huggingface.co/datasets/RuiWu1123Alignment/CB-Bench">
     <img src="https://img.shields.io/badge/HuggingFace-CB--Bench-242938?style=flat-square&logo=huggingface&logoColor=FFD21F" alt="CB-Bench Dataset"></a>
   <a href="https://huggingface.co/datasets/RuiWu1123Alignment/CS-Chain-4k">
@@ -140,10 +135,13 @@ python visualize_attention_attribution.py \
 
 <!-- ## Citation
 ```
-@article{shi2025meaningless,
-  title={Meaningless Tokens, Meaningful Gains: How Activation Shifts Enhance LLM Reasoning},
-  author={Shi, Zeru and Wan, Yingjia and Wang, Zhenting and Wang, Qifan and Yang, Fan and Kreiss, Elisa and Tang, Ruixiang},
-  journal={arXiv preprint arXiv:2510.01032},
-  year={2025}
+@misc{wu2025readscenescriptoutcomeaware,
+      title={Read the Scene, Not the Script: Outcome-Aware Safety for LLMs}, 
+      author={Rui Wu and Yihao Quan and Zeru Shi and Zhenting Wang and Yanshu Li and Ruixiang Tang},
+      year={2025},
+      eprint={2510.04320},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2510.04320}, 
 }
 ``` -->
