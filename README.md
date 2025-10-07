@@ -133,7 +133,7 @@ python visualize_attention_attribution.py \
 ```
 
 
-<!-- ## Citation
+## Citation
 ```
 @misc{wu2025readscenescriptoutcomeaware,
       title={Read the Scene, Not the Script: Outcome-Aware Safety for LLMs}, 
@@ -144,4 +144,4 @@ python visualize_attention_attribution.py \
       primaryClass={cs.CL},
       url={https://arxiv.org/abs/2510.04320}, 
 }
-``` -->
+```
